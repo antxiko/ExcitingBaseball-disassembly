@@ -116,4 +116,4 @@ PAGINAS = [
 # Repositorio nuevo: no hay paginas viejas que redirigir.
 VIEJAS = {}
 
-LOGOTIPO = "logotipo.png"
+LOGOTIPO = 'rotulo.png'
